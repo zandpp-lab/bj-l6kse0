@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#b3261e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BJ Food">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg">
+<title>Beijing Food 24–31 Dec</title>
+<style>
+:root{--red:#b3261e;--ink:#1d1b1a;--mut:#6b6461;--line:#e7e1de;--bg:#f6f3f1;--gold:#a86b00;--gold-soft:#fff3d6;--blue:#1677ff}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Sarabun","Noto Sans Thai","Leelawadee UI",system-ui,sans-serif;padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+button{font:inherit;cursor:pointer}
+a{color:var(--blue)}
+.hdr{background:var(--red);color:#fff;padding:calc(14px + env(safe-area-inset-top)) 16px 10px}
+.hdr .today{font-size:20px;font-weight:700}
+.hdr .sub{font-size:13px;opacity:.85}
+.days{position:sticky;top:0;z-index:2;display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:#fff;border-bottom:1px solid var(--line)}
+.chip{flex:none;border:1px solid var(--line);border-radius:16px;padding:5px 10px;font-size:13px;background:#fff;color:var(--mut)}
+.chip.on{background:var(--red);border-color:var(--red);color:#fff;font-weight:700}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:3;display:flex;background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.tab{flex:1;border:0;background:none;padding:12px 0;font-size:15px;color:var(--mut)}
+.tab.on{color:var(--red);font-weight:700;box-shadow:inset 0 3px 0 var(--red)}
+.tl{padding:12px 14px 20px;max-width:640px;margin:0 auto}
+.slot{font-size:12px;font-weight:700;color:var(--mut);margin:14px 0 6px}
+.act{display:flex;gap:10px;align-items:flex-start;font-size:14px;padding:6px 0}
+.act .dot{width:9px;height:9px;border-radius:50%;background:#c9c0bc;margin-top:6px;flex:none}
+.act small{display:block;color:var(--mut);font-size:12px;word-break:break-word}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;margin:6px 0}
+.card.next{border:2px solid var(--red);box-shadow:0 2px 10px rgba(179,38,30,.15)}
+.card.dim{opacity:.6}
+.badge{display:inline-block;font-size:11px;font-weight:700;border-radius:8px;padding:2px 7px;margin:0 4px 2px 0}
+.b-next{background:var(--red);color:#fff}
+.b-backup{background:#e9e4e1;color:var(--ink)}
+.b-plan{background:var(--gold-soft);color:var(--gold)}
+.b-warn{background:#fff0e0;color:#b45309}
+.b-x{background:#eee;color:#777}
+.b-type{background:#f1ecea;color:var(--mut);font-weight:500}
+.zh{font-size:17px;font-weight:700;margin:6px 0 0;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.copy{font-size:12px;border:1px solid var(--line);border-radius:8px;padding:2px 8px;background:#faf8f7;color:var(--ink)}
+.en{font-size:13px;color:var(--mut);margin-bottom:6px}
+.meta{font-size:13px;line-height:1.55;word-break:break-word}
+.meta div::before{content:"• ";color:#c9c0bc}
+.btns{display:flex;gap:8px;margin-top:10px}
+.amap{flex:1;text-align:center;background:var(--blue);color:#fff;border-radius:10px;padding:9px 0;font-size:14px;font-weight:700;text-decoration:none}
+.amap.app{background:#e8f0ff;color:var(--blue)}
+.amap-s{color:var(--blue);font-weight:700;font-size:12px;text-decoration:none;white-space:nowrap}
+.near{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:14px}
+.near>summary{padding:12px;font-weight:700;font-size:14px}
+.zone{padding-bottom:4px}
+.zone>summary{font-size:12px;color:#fff;background:#6b6461;border-radius:8px;padding:3px 9px;margin:6px 12px;display:inline-block}
+.cat{font-size:12px;font-weight:700;color:var(--red);margin:10px 12px 4px}
+.mini{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 12px;border-top:1px solid #f1ecea;font-size:13px}
+.mini b{font-size:14px}
+.mini .r{display:flex;gap:6px;align-items:center}
+#view-all{max-width:640px;margin:0 auto}
+.search{display:block;width:calc(100% - 28px);margin:12px 14px 6px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:16px}
+.cats{display:flex;gap:6px;overflow-x:auto;padding:4px 14px 10px}
+.toggle{display:block;font-size:13px;color:var(--mut);padding:0 14px 6px}
+.list{padding:0 14px 20px}
+.lc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0}
+.lc .zh{font-size:15px;margin:0}
+.lc .en{margin:2px 0 4px}
+.lnote{font-size:12px;color:var(--mut)}
+.lcrow{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--mut)}
+.empty{text-align:center;color:var(--mut)}
+.foot{text-align:center;font-size:11px;color:var(--mut);padding:8px 0 16px}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#1d1b1a;color:#fff;padding:8px 16px;border-radius:20px;font-size:14px;z-index:4}
+</style>
+</head>
+<body>
+<header class="hdr"><div class="today" id="today"></div><div class="sub" id="sub"></div></header>
+<nav class="days" id="days"></nav>
+<main id="view-plan"></main>
+<main id="view-all" hidden>
+  <input id="q" class="search" type="search" placeholder="🔍 ค้นหา ชื่อจีน / อังกฤษ / ย่าน" autocomplete="off">
+  <div class="cats" id="cats"></div>
+  <label class="toggle"><input type="checkbox" id="showx"> แสดงร้านที่ตัดออก (✖)</label>
+  <div class="list" id="list"></div>
+</main>
+<footer class="foot" id="foot"></footer>
+<nav class="tabs"><button class="tab on" data-view="plan">📅 แพลนวันนี้</button><button class="tab" data-view="all">🍽 ร้านทั้งหมด</button></nav>
+<div class="toast" id="toast" hidden>คัดลอกแล้ว</div>
+<script>window.DATA = /*__DATA__*/null;</script>
+<script>/*__LOGIC__*/</script>
+<script>/*__APP__*/</script>
+</body>
+</html>
