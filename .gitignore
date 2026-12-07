@@ -1,0 +1,5 @@
+data/plan.json
+redact.local.json
+shots/
+__pycache__/
+.pytest_cache/
