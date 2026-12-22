@@ -1,4 +1,4 @@
-const CACHE = "bj-c4c45a8e56";
+const CACHE = "bj-aebc7146d8";
 const FILES = ["./", "index.html", "manifest.json", "icon.svg"];
 
 self.addEventListener("install", e => {

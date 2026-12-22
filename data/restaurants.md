@@ -14,7 +14,7 @@
 |---|---|---|---|---|---|---|---|
 | 1 | `四季民福烤鸭店(王府井东安门店)` | Siji Minfu (Dong'anmen) | เป็ดปักกิ่ง | Wangfujing | D |  | [Amap](https://www.amap.com/place/B0FFHELWET) |
 | 2 | `四季民福烤鸭店(前门店)` | Siji Minfu (Qianmen) | เป็ดปักกิ่ง | Qianmen | D+FB |  | [Amap](https://www.amap.com/place/B0FFK2MS0Z) |
-| 3 | `四季民福烤鸭店(东四十条店)` | Siji Minfu (Dongsi Shitiao) | เป็ดปักกิ่ง | Dongsi Shitiao | D+FB | 📅 27/12 เช้า-เที่ยง ~10:30, 29/12 เย็นสำรอง | [Amap](https://www.amap.com/place/B000A8WB65) |
+| 3 | `四季民福烤鸭店(东四十条店)` | Siji Minfu (Dongsi Shitiao) | เป็ดปักกิ่ง | Dongsi Shitiao | D+FB | 📅 27/12 เย็น ~16:30 (แผน A) หรือ 10:30 (แผน B), 29/12 เย็นสำรอง | [Amap](https://www.amap.com/place/B000A8WB65) |
 | 4 | `四季民福烤鸭店(故宫店)` | Siji Minfu (Forbidden City) | เป็ดปักกิ่ง | Forbidden City | D |  | [Amap](https://www.amap.com/place/B0FFG9V1R9) |
 | 5 | `全聚德(前门店)` | Quanjude (Qianmen) | เป็ดปักกิ่ง | Qianmen | D |  | [Amap](https://www.amap.com/place/B000A81B55) |
 | 6 | `全聚德(北京和平门店)` | Quanjude (Hepingmen) | เป็ดปักกิ่ง* | Hepingmen | FB |  | [Amap](https://www.amap.com/place/B000A87JDG) |
@@ -36,7 +36,7 @@
 | # | ชื่อจีน (copy) | ชื่ออังกฤษ | ประเภท | ย่าน | ที่มา | แพลน | Amap |
 |---|---|---|---|---|---|---|---|
 | 19 | `馅老满(慕田峪店)` ⚠ | Xian Lao Man (Mutianyu) | เกี๊ยว / อาหารบ้านปักกิ่ง | Mutianyu | D+FB | 📅 26/12 เที่ยง ~11:00 (สาขายังไม่ยืนยัน 100%) | [Amap](https://www.amap.com/place/B0FFFEEH45) |
-| 20 | `王奶奶胶东海鲜水饺(三里屯店)` | Wang Nainai Dumplings | เกี๊ยวซีฟู้ดซานตง | Sanlitun | D | 📅 31/12 เที่ยงสำรอง | [Amap](https://www.amap.com/place/B0M2ZR3P41) |
+| 20 | `王奶奶胶东海鲜水饺(三里屯店)` | Wang Nainai Dumplings | เกี๊ยวซีฟู้ดซานตง | Sanlitun | D | 📅 27/12 เย็น (แผน B), 31/12 เที่ยงสำรอง | [Amap](https://www.amap.com/place/B0M2ZR3P41) |
 | 21 | `宫门口馒头铺(呼家楼店)` ⚠ | Gongmenkou (Hujialou) | หมั่นโถว / ขนมนึ่งปักกิ่ง | Hujialou | D |  | [Amap](https://www.amap.com/place/B0KD1M6J2M) |
 | 22 | `宫门口馒头铺(创始人总店)` | Gongmenkou (Founder) | หมั่นโถว / ขนมนึ่งปักกิ่ง | Qianmen | D |  | [Amap](https://www.amap.com/place/B0FFIR7BYB) |
 | 23 | `雲田包子铺(团结湖店)` | Yuntian Baozi | ซาลาเปา | Tuanjiehu | D |  | [Amap](https://www.amap.com/place/B0K2SA918P) |
