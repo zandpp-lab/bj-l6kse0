@@ -14,12 +14,12 @@
 |---|---|---|---|---|---|---|---|
 | 1 | `四季民福烤鸭店(王府井东安门店)` | Siji Minfu (Dong'anmen) | เป็ดปักกิ่ง | Wangfujing | D |  | [Amap](https://www.amap.com/place/B0FFHELWET) |
 | 2 | `四季民福烤鸭店(前门店)` | Siji Minfu (Qianmen) | เป็ดปักกิ่ง | Qianmen | D+FB |  | [Amap](https://www.amap.com/place/B0FFK2MS0Z) |
-| 3 | `四季民福烤鸭店(东四十条店)` | Siji Minfu (Dongsi Shitiao) | เป็ดปักกิ่ง | Dongsi Shitiao | D+FB | 📅 27/12 เย็น ~16:30, 29/12 เย็นสำรอง | [Amap](https://www.amap.com/place/B000A8WB65) |
+| 3 | `四季民福烤鸭店(东四十条店)` | Siji Minfu (Dongsi Shitiao) | เป็ดปักกิ่ง | Dongsi Shitiao | D+FB | 📅 27/12 เช้า-เที่ยง ~10:30, 29/12 เย็นสำรอง | [Amap](https://www.amap.com/place/B000A8WB65) |
 | 4 | `四季民福烤鸭店(故宫店)` | Siji Minfu (Forbidden City) | เป็ดปักกิ่ง | Forbidden City | D |  | [Amap](https://www.amap.com/place/B0FFG9V1R9) |
 | 5 | `全聚德(前门店)` | Quanjude (Qianmen) | เป็ดปักกิ่ง | Qianmen | D |  | [Amap](https://www.amap.com/place/B000A81B55) |
 | 6 | `全聚德(北京和平门店)` | Quanjude (Hepingmen) | เป็ดปักกิ่ง* | Hepingmen | FB |  | [Amap](https://www.amap.com/place/B000A87JDG) |
-| 7 | `紫光园·烤鸭·小馆(雍和宫店)` | Ziguangyuan (Yonghegong) | เป็ดปักกิ่ง* | Yonghegong | FB | 📅 27/12 เที่ยง | [Amap](https://www.amap.com/place/B0L02ZMVK9) |
-| 8 | `紫光园·烤鸭·北京菜(前门大栅栏店)` | Ziguangyuan (Dashilan) | อาหารปักกิ่งฮาลาล | Qianmen | D |  | [Amap](https://www.amap.com/place/B0KA9ZNT40) |
+| 7 | `紫光园·烤鸭·小馆(雍和宫店)` | Ziguangyuan (Yonghegong) | เป็ดปักกิ่ง* | Yonghegong | FB |  | [Amap](https://www.amap.com/place/B0L02ZMVK9) |
+| 8 | `紫光园·烤鸭·北京菜(前门大栅栏店)` | Ziguangyuan (Dashilan) | อาหารปักกิ่งฮาลาล | Qianmen | D | 📅 29/12 เที่ยง | [Amap](https://www.amap.com/place/B0KA9ZNT40) |
 | 9 | `同福斋烤鸭店` | Tongfuzhai | เป็ดปักกิ่ง | Gongti | D |  | [Amap](https://www.amap.com/place/B0JRCZAYIZ) |
 | 10 | `泰合小馆·烤鸭·北京菜(三里屯店)` | Taihe Xiaoguan | เป็ดปักกิ่ง / อาหารปักกิ่ง | Sanlitun | D |  | [Amap](https://www.amap.com/place/B0FFIXZ89D) |
 | 11 | `小吊梨汤·北京菜·烤鸭(鸟巢店)` | Xiaodiao Liting (Bird's Nest) | อาหารปักกิ่ง / เป็ดย่าง | Bird's Nest | D |  | [Amap](https://www.amap.com/place/B0FFF4T3O0) |
@@ -63,7 +63,7 @@
 | 39 | `玺源居涮肉(王府井店)` | Xiyuanju | สุกี้เนื้อลวก* | Wangfujing | FB |  | [Amap](https://www.amap.com/place/B0K6LUK6U9) |
 | 40 | `壶·茶馆火锅·白茶(三里屯概念店)` | Hu Tea House Hotpot | หม้อไฟ + ชาขาว* | Sanlitun | FB |  | [Amap](https://www.amap.com/place/B0JKJSJ447) |
 | 41 | `珍滋味海鲜粥火锅(工体店)` | Zhenziwei | หม้อไฟโจ๊กซีฟู้ด* | Gongti | FB |  | [Amap](https://www.amap.com/place/B000A9O6Q4) |
-| 42 | `烤肉刘·清真老北京炙子烤肉(前门二条店)` | Kaorou Liu (Qianmen) | เนื้อย่างปักกิ่งฮาลาล | Qianmen | D | 📅 29/12 เที่ยง | [Amap](https://www.amap.com/place/B0LDJKQD3Y) |
+| 42 | `烤肉刘·清真老北京炙子烤肉(前门二条店)` | Kaorou Liu (Qianmen) | เนื้อย่างปักกิ่งฮาลาล | Qianmen | D | 📅 29/12 เที่ยงสำรอง | [Amap](https://www.amap.com/place/B0LDJKQD3Y) |
 | 43 | `烤肉刘·清真老北京炙子烤肉(三里屯店)` | Kaorou Liu (Sanlitun) | เนื้อย่างปักกิ่งฮาลาล* | Sanlitun | FB |  | [Amap](https://www.amap.com/place/B0LAXR3X53) |
 | 44 | `很久以前羊肉串(东大桥店)` | Long Time Ago (Dongdaqiao) | เนื้อแกะเสียบไม้ | Dongdaqiao | D+FB | 📅 26/12 เย็น (ต้องกิน · กดคิวล่วงหน้า) | [Amap](https://www.amap.com/place/B0FFKHJKSA) |
 | 45 | `很久以前羊肉串(北京来福士店)` | Long Time Ago (Raffles) | เนื้อแกะเสียบไม้ | Dongzhimen | D |  | [Amap](https://www.amap.com/place/B0LDZ9VJMB) |
@@ -163,8 +163,8 @@
 
 | # | ชื่อจีน (copy) | ชื่ออังกฤษ | ประเภท | ย่าน | ที่มา | แพลน | Amap |
 |---|---|---|---|---|---|---|---|
-| 110 | `昌顺马记小吃店(团结湖店)` ⚠ | Changshun Maji | อาหารเช้า / ของว่างปักกิ่ง | Tuanjiehu | P | 📅 27/12 เช้า (06:30–20:30) | [Amap](https://www.amap.com/place/B0K094XP49) |
-| 111 | `南城香(春秀路店)` | Nanchengxiang (Chunxiu Rd) | โรงอาหารชุมชน / อาหารเช้า | Chunxiu Rd | P | 📅 28/12 เช้า | [Amap](https://www.amap.com/place/B0KAVD515U) |
+| 110 | `昌顺马记小吃店(团结湖店)` ⚠ | Changshun Maji | อาหารเช้า / ของว่างปักกิ่ง | Tuanjiehu | P | 📅 28/12 เช้า (06:30–20:30) | [Amap](https://www.amap.com/place/B0K094XP49) |
+| 111 | `南城香(春秀路店)` | Nanchengxiang (Chunxiu Rd) | โรงอาหารชุมชน / อาหารเช้า | Chunxiu Rd | P | 📅 28/12 เช้าสำรอง | [Amap](https://www.amap.com/place/B0KAVD515U) |
 | 112 | `吴记潮汕小馆(朝阳门店)` | Wuji Chaoshan | อาหารแต้จิ๋ว | Chaoyangmen | P | 📅 28/12 เย็นสำรอง (ถ้าออกจาก Universal หลัง ~20:30) | [Amap](https://www.amap.com/place/B0L3FR65J0) |
 | 113 | `大米先生·湘菜小炒(北京朝阳好世界店)` ⚠ | Mr. Rice Hunan | หูหนานผัดจานเล็ก | Dongsanhuan N | P | 📅 29/12 เย็นสำรอง | [Amap](https://www.amap.com/place/B0M1S1Q8G2) |
 | 114 | `陶陶居酒家(太古里店)` | Taotaoju (Taikoo Li) | ติ่มซำ / กวางตุ้ง | Sanlitun | P | 📅 31/12 เที่ยง ~10:30 (ผู้ใช้เปลี่ยนใจกลับมากิน 6/12) | [Amap](https://www.amap.com/place/B0H305D455) |

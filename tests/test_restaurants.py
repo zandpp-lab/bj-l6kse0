@@ -23,7 +23,7 @@ def test_fields_of_row_3(restaurants):
     assert r["en"] == "Siji Minfu (Dongsi Shitiao)"
     assert r["area"] == "Dongsi Shitiao"
     assert r["category"] == 1
-    assert r["plan_label"] == "27/12 เย็น ~16:30, 29/12 เย็นสำรอง"
+    assert r["plan_label"] == "27/12 เช้า-เที่ยง ~10:30, 29/12 เย็นสำรอง"
     assert r["amap"] == "https://www.amap.com/place/B000A8WB65"
     assert not r["excluded"] and not r["warn"] and not r["app_only"]
 
